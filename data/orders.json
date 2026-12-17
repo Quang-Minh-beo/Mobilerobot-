@@ -1,0 +1,198 @@
+{
+  "schema_version": 1,
+  "next_order_seq": 25,
+  "orders": [
+    {
+      "order_id": "ORD-0001",
+      "table_id": "T1",
+      "created_at": "2026-11-26T14:26:34.364+00:00",
+      "assigned_robot_id": "R1",
+      "status": "SERVED",
+      "served_at": "2026-11-26T14:26:56.666+00:00"
+    },
+    {
+      "order_id": "ORD-0002",
+      "table_id": "T1",
+      "created_at": "2026-11-26T14:27:31.724+00:00",
+      "assigned_robot_id": "R1",
+      "status": "SERVED",
+      "served_at": "2026-11-26T14:27:56.020+00:00"
+    },
+    {
+      "order_id": "ORD-0003",
+      "table_id": "T8",
+      "created_at": "2026-11-26T14:27:46.541+00:00",
+      "assigned_robot_id": "R2",
+      "status": "SERVED",
+      "served_at": "2026-11-26T14:28:40.976+00:00"
+    },
+    {
+      "order_id": "ORD-0004",
+      "table_id": "T6",
+      "created_at": "2026-11-26T14:27:48.936+00:00",
+      "assigned_robot_id": "R4",
+      "status": "SERVED",
+      "served_at": "2026-11-26T14:28:20.838+00:00"
+    },
+    {
+      "order_id": "ORD-0005",
+      "table_id": "T9",
+      "created_at": "2026-11-26T14:27:49.937+00:00",
+      "assigned_robot_id": "R5",
+      "status": "SERVED",
+      "served_at": "2026-11-26T14:28:39.097+00:00"
+    },
+    {
+      "order_id": "ORD-0006",
+      "table_id": "T5",
+      "created_at": "2026-11-26T14:27:50.743+00:00",
+      "assigned_robot_id": "R3",
+      "status": "SERVED",
+      "served_at": "2026-11-26T14:28:46.530+00:00"
+    },
+    {
+      "order_id": "ORD-0007",
+      "table_id": "T1",
+      "created_at": "2026-11-26T14:31:26.295+00:00",
+      "assigned_robot_id": "R1",
+      "status": "SERVED",
+      "served_at": "2026-11-26T14:32:22.182+00:00"
+    },
+    {
+      "order_id": "ORD-0008",
+      "table_id": "T10",
+      "created_at": "2026-11-26T14:31:54.532+00:00",
+      "assigned_robot_id": "R4",
+      "status": "SERVED",
+      "served_at": "2026-11-26T14:32:48.996+00:00"
+    },
+    {
+      "order_id": "ORD-0009",
+      "table_id": "T7",
+      "created_at": "2026-11-26T14:33:37.872+00:00",
+      "assigned_robot_id": "R1",
+      "status": "SERVED",
+      "served_at": "2026-11-26T14:34:31.256+00:00"
+    },
+    {
+      "order_id": "ORD-0010",
+      "table_id": "T7",
+      "created_at": "2026-11-26T14:35:24.126+00:00",
+      "assigned_robot_id": "R1",
+      "status": "SERVED",
+      "served_at": "2026-11-26T14:36:26.449+00:00"
+    },
+    {
+      "order_id": "ORD-0011",
+      "table_id": "T7",
+      "created_at": "2026-11-26T14:37:26.080+00:00",
+      "assigned_robot_id": "R1",
+      "status": "SERVED",
+      "served_at": "2026-11-26T14:38:09.330+00:00"
+    },
+    {
+      "order_id": "ORD-0012",
+      "table_id": "T4",
+      "created_at": "2026-11-26T14:41:29.790+00:00",
+      "assigned_robot_id": "R4",
+      "status": "SERVED",
+      "served_at": "2026-11-26T14:41:53.910+00:00"
+    },
+    {
+      "order_id": "ORD-0013",
+      "table_id": "T1",
+      "created_at": "2026-12-02T06:18:45.395+00:00",
+      "assigned_robot_id": "R1",
+      "status": "SERVED",
+      "served_at": "2026-12-02T06:48:32.824+00:00"
+    },
+    {
+      "order_id": "ORD-0014",
+      "table_id": "T2",
+      "created_at": "2026-12-02T06:48:03.287+00:00",
+      "assigned_robot_id": "R2",
+      "status": "SERVED",
+      "served_at": "2026-12-02T06:48:42.771+00:00"
+    },
+    {
+      "order_id": "ORD-0015",
+      "table_id": "T3",
+      "created_at": "2026-12-02T06:48:03.319+00:00",
+      "assigned_robot_id": "R4",
+      "status": "SERVED",
+      "served_at": "2026-12-02T06:48:40.988+00:00"
+    },
+    {
+      "order_id": "ORD-0016",
+      "table_id": "T4",
+      "created_at": "2026-12-02T06:48:03.324+00:00",
+      "assigned_robot_id": "R5",
+      "status": "SERVED",
+      "served_at": "2026-12-02T06:48:41.800+00:00"
+    },
+    {
+      "order_id": "ORD-0017",
+      "table_id": "T5",
+      "created_at": "2026-12-02T06:48:03.327+00:00",
+      "assigned_robot_id": "R3",
+      "status": "SERVED",
+      "served_at": "2026-12-02T06:49:03.522+00:00"
+    },
+    {
+      "order_id": "ORD-0018",
+      "table_id": "T6",
+      "created_at": "2026-12-02T06:48:03.331+00:00",
+      "assigned_robot_id": "R1",
+      "status": "SERVED",
+      "served_at": "2026-12-02T06:51:10.216+00:00"
+    },
+    {
+      "order_id": "ORD-0019",
+      "table_id": "T7",
+      "created_at": "2026-12-02T06:48:03.332+00:00",
+      "assigned_robot_id": "R5",
+      "status": "SERVED",
+      "served_at": "2026-12-02T06:51:56.635+00:00"
+    },
+    {
+      "order_id": "ORD-0020",
+      "table_id": "T8",
+      "created_at": "2026-12-02T06:48:03.335+00:00",
+      "assigned_robot_id": "R2",
+      "status": "SERVED",
+      "served_at": "2026-12-02T06:51:24.631+00:00"
+    },
+    {
+      "order_id": "ORD-0021",
+      "table_id": "T9",
+      "created_at": "2026-12-02T06:48:03.335+00:00",
+      "assigned_robot_id": "R3",
+      "status": "SERVED",
+      "served_at": "2026-12-02T06:52:20.522+00:00"
+    },
+    {
+      "order_id": "ORD-0022",
+      "table_id": "T10",
+      "created_at": "2026-12-02T06:48:03.339+00:00",
+      "assigned_robot_id": "R4",
+      "status": "SERVED",
+      "served_at": "2026-12-11T07:14:39.319+00:00"
+    },
+    {
+      "order_id": "ORD-0023",
+      "table_id": "T8",
+      "created_at": "2026-12-11T07:12:08.358+00:00",
+      "assigned_robot_id": "R2",
+      "status": "SERVED",
+      "served_at": "2026-12-11T07:14:36.943+00:00"
+    },
+    {
+      "order_id": "ORD-0024",
+      "table_id": "T9",
+      "created_at": "2026-12-11T07:13:08.680+00:00",
+      "assigned_robot_id": "R5",
+      "status": "SERVED",
+      "served_at": "2026-12-11T07:14:49.584+00:00"
+    }
+  ]
+}

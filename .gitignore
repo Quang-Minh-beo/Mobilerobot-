@@ -1,0 +1,20 @@
+# AI / Agent / Skills / Internal workflow logs
+.agents/
+AGENTS.md
+PLAN_MOBILE_ROBOT_HOAN_CHINH.md
+docs/PLAN.md
+docs/PROGRESS.md
+
+# Python cache & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# IDE & OS
+.vscode/
+.idea/
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
